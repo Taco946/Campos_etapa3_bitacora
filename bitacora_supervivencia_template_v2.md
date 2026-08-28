@@ -33,11 +33,12 @@ Se hará la activación de un servidor secundario
 que provea los mismos servicios que el servidor principal.
 
 
-**Commit de recuperación:** (pegue aquí el hash o el mensaje del commit)
+**Commit de recuperación:** (49c6fa1817c0ecaf0af8ea9991a6e8a2c09afb9d)
 
 ## 4. Aprendizaje / mejora
 
 <!-- ¿Qué estrategia complementaria (respaldo, redundancia o monitoreo)
      hubiera anticipado este resultado, en relación con el criterio de
      performance del Anexo 1 (listado de trámites en menos de 4 segundos)? -->
+Asegurarse que el sistema tenga la suficiente capacidad como para realizar el listado de trámites en menos de 4 segundos, hacer operativos de ciberseguridad para detectar cualquier tipo de acción anómala, tener siempre un respaldo del servidor principal. Estas dos acciones van a permitir que la empresa siempre tenga un respaldo de funciones en caso de sufrir una ataque además de siempre garantiza el servicio a sus clientes 
 
